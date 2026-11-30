@@ -1,10 +1,18 @@
 # James Sampson
 
-## Computer Science Project Portfolio
+**Computer Science · Cybersecurity · Southern Methodist University · Expected May 2027**
 
-I study computer science at **Southern Methodist University**, with a **cybersecurity specialization**. I expect to graduate with a **B.S. in Computer Science in May 2027**.
+I’m interested in software engineering and building systems whose behavior I can test and explain. My work includes an AI engineering internship with BNY's Eliza platform and individual coursework in systems programming, AI search, and text classification.
 
-My selected individual coursework covers AI search, text classification, and concurrent systems programming. I focus on understandable implementations, measured behavior, and clear explanations of engineering tradeoffs.
+## Featured engineering labs
+
+| Project | What to look for | Verification |
+| --- | --- | --- |
+| [Mobility Pulse](projects/mobility-pulse/) | React + TypeScript dashboard for triaging missing heartbeats, latency spikes, and timeouts from a Python-generated replay. | Seven regression tests, production build, and Chromium smoke test covering retry, route drilldown, and mobile width. |
+| [SignalBench](projects/signalbench/) | CPU-first Python training benchmark with chronological splits and a latency-only baseline. | Five tests. On 250,000 synthetic events, held-out average precision rose from 0.454 to 0.745; at the F1-selected cutoff, recall fell from 0.722 to 0.674. |
+| [QueueGuard](projects/queueguard/) | Python + SQLite dispatch API for safe retries, duplicate prevention, and concurrent workers. | Eight HTTP integration tests; four parallel submits created one job and four claimants received one lease. |
+
+The three labs use synthetic data. They are AI-assisted starter projects verified in cloud Linux, not company systems or completed Windows runs. The [roadmap](projects/) lays out hands-on extensions and acceptance criteria. The remaining examples are recorded individual coursework.
 
 ## Included source example
 

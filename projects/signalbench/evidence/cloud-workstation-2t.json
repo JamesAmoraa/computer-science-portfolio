@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "events": 250000,
+  "seed": 73,
+  "requested_threads": 2,
+  "features": [
+    "latency_ms",
+    "retry_rate",
+    "cpu_fraction",
+    "queue_depth",
+    "missing_heartbeat_rate"
+  ],
+  "threshold_selection": "validation F1, ties to higher cutoff",
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0",
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "split": {
+    "train": {
+      "first_index": 0,
+      "stop_index_exclusive": 150000,
+      "rows": 150000,
+      "incident_rate": 0.20820666666666668
+    },
+    "validation": {
+      "first_index": 150000,
+      "stop_index_exclusive": 200000,
+      "rows": 50000,
+      "incident_rate": 0.20548
+    },
+    "test": {
+      "first_index": 200000,
+      "stop_index_exclusive": 250000,
+      "rows": 50000,
+      "incident_rate": 0.27694
+    }
+  },
+  "test_metrics": {
+    "latency_baseline": {
+      "average_precision": 0.4536112913087158,
+      "precision": 0.3804376784015224,
+      "recall": 0.7218892178811295,
+      "f1": 0.49828024525198145,
+      "threshold": 0.41000000000000003,
+      "confusion": {
+        "tn": 19874,
+        "fp": 16279,
+        "fn": 3851,
+        "tp": 9996
+      }
+    },
+    "gradient_boosting": {
+      "average_precision": 0.7453634557048957,
+      "precision": 0.6633494455501848,
+      "recall": 0.6739365927637756,
+      "f1": 0.6686011105140606,
+      "threshold": 0.31,
+      "confusion": {
+        "tn": 31417,
+        "fp": 4736,
+        "fn": 4515,
+        "tp": 9332
+      }
+    }
+  },
+  "timings_seconds": {
+    "fit": 0.4125861510000277,
+    "test_inference": 0.10317833600004178,
+    "workflow": 1.2932732819999728
+  }
+}
