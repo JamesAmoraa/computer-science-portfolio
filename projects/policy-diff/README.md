@@ -30,7 +30,7 @@ Check the approved baseline in as a release artifact. Diff the proposed snapshot
 python contract_guard.py contracts/released.json contracts/candidate.json --format json > contract-report.json
 ```
 
-Exit 1 should block the release or go through an intentional compatibility decision; exit 2 means fix the input or the tool's coverage before taking a decision. Do not use `|| true` in the real release gate. The standalone GitHub Actions sample exercises a passing and expected-failure fixture to prove the gate itself. In a monorepo, set its working directory to this project.
+Exit 1 should block the release or go through an intentional compatibility decision; exit 2 means fix the input or the tool's coverage before taking a decision. Do not use `|| true` in the real release gate. This repository does not include a GitHub Actions workflow for Policy Diff. To add one, run the unit tests and both fixtures from `projects/policy-diff`, asserting exit 0 for the compatible fixture and exit 1 for the breaking fixture.
 
 ## Why request and response rules differ
 
